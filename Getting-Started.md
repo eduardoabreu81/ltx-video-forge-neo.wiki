@@ -1,6 +1,6 @@
 # Getting started
 
-This guide takes you from a working Forge Neo to your first LTX video. It describes version **0.1.0**, a first preview.
+This guide takes you from a working Forge Neo to your first LTX video. It describes version **0.2.0**, a preview.
 
 ## Requirements
 

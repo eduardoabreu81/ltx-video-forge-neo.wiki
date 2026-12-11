@@ -2,7 +2,7 @@
 
 **Work in progress.** This is a first preview: it works, but it is not complete support for every LTX file or ComfyUI workflow, and it has been tested on one card. The plans below are not promises or dates.
 
-## Works now (0.1.0)
+## Works now (0.2.0)
 
 Everything here was generated on an NVIDIA A40 (48 GB) with plenty of system RAM.
 
