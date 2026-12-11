@@ -58,6 +58,17 @@ The official LTX-2.3 workflows use **25 FPS**.
 
 The extension tells them apart by the file name: a file with `dev` in its name is a dev checkpoint. Keep the official names.
 
+The LTX-2.5 dev checkpoint on the A40, same prompt and seed, one stage, 1280×704, 121 frames:
+
+| Dev, 20 steps, CFG 4, LTX | Dev + distilled LoRA, 8 steps, CFG 1, LTX Distilled |
+| :---: | :---: |
+| [![A drone flies over waves toward a lighthouse at sunset, made with the dev checkpoint](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-dev.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-dev.mp4) | [![The same coastline made with the dev checkpoint and the distilled LoRA](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-dev-lora-10.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-dev-lora-10.mp4) |
+| about 3 minutes of sampling (9 s per step: CFG above 1 runs the model twice) | about 35 seconds of sampling, as fast as the distilled checkpoint |
+
+The LoRA was loaded with `<lora:ltx-2.5-22b-distilled-lora-450-bf16:1.0>`, ltx-2.5-22b-dev-transformer-comfy-int8-convrot with the INT8 text encoder and the conv VAE, seed 123. At weight 0.5 it also ran in 8 steps at the same speed.
+
+> Aerial drone shot gliding over a rocky coastline at golden hour. Waves crash against cliffs and seabirds circle below the camera, which slowly rises to reveal a lighthouse. Wind, surf and gull calls.
+
 ## Community files
 
 These community files were loaded and generated with; look for them by name on Civitai or Hugging Face:
@@ -67,6 +78,17 @@ These community files were loaded and generated with; look for them by name on C
 | LTX-2.5 distilled **W4A8** (TiwazM) | A smaller LTX-2.5 model (12.8 GB) |
 | LTX-2.5 distilled **INT8** and **W4A8** (tsolful) | The INT8 one is the same as the official file |
 | Gemma 4 with-proj **W4A8** | A smaller LTX-2.5 text encoder (11 GB) |
+
+The same prompt and seed with the official INT8 files and with the W4A8 ones: the videos come out almost the same, at the same speed. LTX-2.5 distilled, one stage, 1280×704, 121 frames, seed 2024, on the A40:
+
+| Official INT8 model and text encoder | W4A8 model (TiwazM), INT8 text encoder | W4A8 model and W4A8 text encoder |
+| :---: | :---: | :---: |
+| [![A street dancer on a basketball court at sunset, official INT8 files](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-int8.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-int8.mp4) | [![The same dancer with the W4A8 model](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-w4a8.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-w4a8.mp4) | [![The same dancer with the W4A8 model and text encoder](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-w4a8-te-w4a8.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/dance-w4a8-te-w4a8.mp4) |
+| 35 s of sampling | 36 s | 36 s |
+
+The W4A8 text encoder with the official model also took 35 s. The smaller files take less space; on the A40 they were not faster.
+
+> A young street dancer in a red hoodie performs fast breakdance spins and freezes on an outdoor basketball court at sunset, friends clapping in a circle around him. The camera circles the dancer at knee height. Sneakers squeak on the court, a hip-hop beat plays from a speaker, the friends cheer and shout.
 
 ## Not supported yet
 
