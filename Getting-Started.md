@@ -41,7 +41,7 @@ Create the `models/latent_upscale_models` folder if it is not there. Take the **
 ## Your first video
 
 1. Restart Forge Neo (or refresh the model lists) so it sees the new files.
-2. Pick the **ltx** UI preset at the top.
+2. Pick the **LTX Video** UI preset at the top (**ltx** on an older Forge Neo).
 3. Select the LTX checkpoint. The **LTX Video** panel appears under the generation settings, and the sampler, schedule, steps and CFG are set for you.
 4. Under **VAE / Text Encoder**, select the text encoder and **both** VAEs. The panel's **Components** list shows what the extension found.
 5. Set **Width** 1280 and **Height** 704, **Frames** 121 (5 seconds), and tick **Two stages** in the LTX Video panel.

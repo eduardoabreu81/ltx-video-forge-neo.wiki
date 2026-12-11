@@ -13,7 +13,7 @@ Everything here was generated on an NVIDIA A40 (48 GB) with plenty of system RAM
 - **Community files** in INT8 and W4A8 formats
 - **Still image** and **video without sound**
 - **Never OOM Integrated**, weights kept file-backed in RAM, safe model switching
-- The **ltx** UI preset, the **LTX Distilled** and **LTX** schedules, **Frames** in place of Batch Size
+- The **LTX Video** UI preset (**ltx** on an older Forge Neo), the **LTX Distilled** and **LTX** schedules, **Frames** in place of Batch Size
 
 ## Next
 

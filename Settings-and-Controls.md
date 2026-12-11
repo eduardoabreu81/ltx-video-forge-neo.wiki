@@ -13,7 +13,7 @@ LTX uses Forge Neo's own controls, plus a small **LTX Video** panel that appears
 | **Sampling steps** | 8 for distilled, 20 for dev. |
 | **CFG Scale** | 1 for distilled - the negative prompt is not used at CFG 1. 3 to 4 for dev. |
 | **Batch count** | 1. |
-| **ltx UI preset** | Sets the sampler, schedule, steps and CFG of the distilled recipe. |
+| **LTX Video UI preset** | Sets the sampler, schedule, steps and CFG of the distilled recipe. Called **ltx** on an older Forge Neo; on a newer one you can change it in the **Preset Editor** (Settings > System). |
 
 When you select an LTX checkpoint, the extension sets the sampler, schedule, steps and CFG for it: distilled or dev is told by the file name (`dev` in the name). The console warns when the CFG does not suit the checkpoint.
 
