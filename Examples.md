@@ -28,6 +28,16 @@ A short prompt that worked well: one subject and simple actions in order. Seed 1
 
 > A golden retriever runs along a sunlit beach toward the camera, splashing through shallow waves, then slows down, stops in front of the camera and shakes the water from its fur. Waves crash, the dog pants and barks once.
 
+## A line of dialogue
+
+[![A baker folds dough on a wooden table in a small kitchen and looks up to speak](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/baker-dialogue.gif)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/baker-dialogue.mp4)
+
+Put the words in quotes and say how they are spoken: LTX makes the voice, the lip movement and the room sound together. Click for the MP4 to hear it. **One stage** (8 steps at 1280×704), seed 7, about 35 seconds of sampling.
+
+> Medium shot in a small bakery kitchen at dawn. A baker with flour on her apron folds dough on a wooden table, then looks up and says warmly: "The first batch is always the best." Soft window light, the hum of an oven, a radio playing quietly.
+
+Do not mention subtitles in a prompt with dialogue, not even "no subtitles": at CFG 1 the words can end up written on screen.
+
 ## Rainy Tokyo, in three LTX versions
 
 | LTX-2.5 | LTX-2.3 | LTX-2 |
@@ -52,3 +62,11 @@ The two pictures ([first](https://raw.githubusercontent.com/wiki/eduardoabreu81/
 > The red car starts its engine and drives off from the farmhouse down the dusty road toward the hills; the camera stays still as dust rises. Engine rumble, gravel crunching, birds.
 
 This short prompt leaves the model to guess the story between the pictures - in the first-and-last clip the car jumps from one place to the other. A longer description of the drive ([Writing Prompts](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Writing-Prompts)) gives the model a path to follow.
+
+## Still image
+
+[![A rocky coastline at sunset seen from a drone, waves breaking along the cliffs](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-still.jpg)](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/coast-still.jpg)
+
+**Output: Still image** in the LTX Video panel makes one picture instead of a clip - handy to try a prompt or a seed quickly, or to make the pictures for [First and Last Frame](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/First-and-Last-Frame). LTX-2.5 distilled, one stage, 1280×704, seed 123: about 4 seconds of sampling and 18 seconds in all on the A40.
+
+> Aerial drone shot gliding over a rocky coastline at golden hour. Waves crash against cliffs and seabirds circle below the camera, which slowly rises to reveal a lighthouse. Wind, surf and gull calls.
