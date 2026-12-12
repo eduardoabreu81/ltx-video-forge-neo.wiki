@@ -30,6 +30,7 @@ Generate **videos with sound** with [LTX-2.5](https://huggingface.co/Lightricks/
 | What each control does | [Settings and Controls](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Settings-and-Controls) |
 | See what it can do | [Examples](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Examples) |
 | Something went wrong | [Troubleshooting](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Troubleshooting) |
+| What changed in each version | [Changelog](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Changelog) |
 
 ## What to expect
 
