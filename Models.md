@@ -90,7 +90,7 @@ The W4A8 text encoder with the official model also took 35 s. The smaller files 
 
 > A young street dancer in a red hoodie performs fast breakdance spins and freezes on an outdoor basketball court at sunset, friends clapping in a circle around him. The camera circles the dancer at knee height. Sneakers squeak on the court, a hip-hop beat plays from a speaker, the friends cheer and shout.
 
-## Not supported yet
+## Not supported
 
 - **GGUF** checkpoints and text encoders
 - **NVFP4** files (for RTX 50 series cards)
@@ -99,4 +99,3 @@ The W4A8 text encoder with the official model also took 35 s. The smaller files 
 - **IC-LoRAs** (control, reference) and the **ID-LoRA** of LTX-2.3
 - The **prompt enhancer** model (`gemma4_e2b_it`)
 
-See the [Roadmap](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Roadmap).

@@ -47,4 +47,4 @@ The official LTX-2.5 text-to-video workflow comes with this prompt. It is a good
 - **From a picture**, start with the picture as it is, then describe what happens next. The official image-to-video example starts with "Use the provided start image as the first frame."
 - **Text in the video** works when you describe it exactly - the official example spells out the title, its font, size and place.
 - **Write in English.** The official prompt enhancer writes in English even when asked in another language.
-- **A prompt enhancer is planned** for the extension, to rewrite short prompts like the official workflow does. Until then, write the long description yourself, or ask any chat assistant to rewrite your idea with the rules above.
+- **The extension has no prompt enhancer** to rewrite short prompts like the official workflow does. Write the long description yourself, or ask any chat assistant to rewrite your idea with the rules above.

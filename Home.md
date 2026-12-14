@@ -11,7 +11,7 @@ Generate **videos with sound** with [LTX-2.5](https://huggingface.co/Lightricks/
 | [![Arctic hunter, the official example prompt](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/arctic-template.gif)](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Examples#arctic-hunter-the-official-example) | [![A barista slides a latte toward the camera](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/cafe-long-prompt.gif)](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Writing-Prompts) | [![A red car leaves a farmhouse](https://raw.githubusercontent.com/wiki/eduardoabreu81/ltx-video-forge-neo/media/car-first-last.gif)](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/First-and-Last-Frame) |
 
 > [!IMPORTANT]
-> **Work in progress - preview, version 0.2.0.** Checked on one card only, an NVIDIA A40 (48 GB) with plenty of system RAM. Several parts of the official LTX workflows are not here yet - the prompt enhancer, the diffusion video decoder, GGUF files, reference and control features - and smaller cards have not been tested. See the [Roadmap](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Roadmap).
+> **Work in progress - preview, version 0.2.0.** Checked on one card only, an NVIDIA A40 (48 GB) with plenty of system RAM. Several parts of the official LTX workflows are not supported - the prompt enhancer, the diffusion video decoder, GGUF files, reference and control features - and smaller cards have not been tested.
 
 ## What it does
 

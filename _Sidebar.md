@@ -16,7 +16,6 @@
 - [Models](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Models)
 - [Performance and Memory](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Performance-and-Memory)
 - [Troubleshooting](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Troubleshooting)
-- [Roadmap](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Roadmap)
 - [Changelog](https://github.com/eduardoabreu81/ltx-video-forge-neo/wiki/Changelog)
 
 [Repository](https://github.com/eduardoabreu81/ltx-video-forge-neo) · [Issues](https://github.com/eduardoabreu81/ltx-video-forge-neo/issues)
