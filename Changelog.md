@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ltx-video-forge-neo/releases).
 
+## v0.2.1 - Loads On Current Forge Neo Again
+
+- **LTX models load again** - on current Forge Neo, loading an LTX checkpoint stopped with `'AudioVAE' object has no attribute 'decoder'`, for LTX-2.5, LTX-2.3 and LTX-2; they now load as before ([#2](https://github.com/eduardoabreu81/ltx-video-forge-neo/issues/2)), thanks to [@d33pth0ug4t](https://github.com/d33pth0ug4t) for the report and the full trace
+- **LTX panel on Gradio 6** - on Forge Neo's Gradio 6 test version, the panel in img2img stayed hidden when the LTX checkpoint was chosen before opening that tab
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **LTX Video** and shows in Forge's **Preset Editor** (Settings > System), where you can change it
